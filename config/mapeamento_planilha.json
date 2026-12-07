@@ -1,0 +1,10 @@
+{
+  "arquivo_planilha": "Fonte_Dados.xlsx",
+  "guias": [
+    {
+      "guia": "Gestao_Negocios",
+      "tabela": "Gestao_Negocios",
+      "coluna_id": "Id GN"
+    }
+  ]
+}
